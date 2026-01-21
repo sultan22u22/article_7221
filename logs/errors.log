@@ -1,0 +1,2 @@
+
+> /Library/Frameworks/Python.framework/Versions/3.8/bin/archivebox add https://www.theamericanjournals.com/index.php/tajiir/article/view/7221; ts=2026-01-21__10:25:07 version=0.6.2 docker=False is_tty=True
